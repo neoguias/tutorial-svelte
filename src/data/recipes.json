@@ -1,0 +1,54 @@
+[
+  {
+    "id": "tortilla-de-patatas",
+    "title": "Tortilla de patatas",
+    "minutes": 40,
+    "servings": 4,
+    "ingredients": [
+      { "name": "patatas", "amount": 500, "unit": "g" },
+      { "name": "huevos", "amount": 6, "unit": "" },
+      { "name": "cebolla", "amount": 1, "unit": "" },
+      { "name": "aceite de oliva", "amount": 200, "unit": "ml" }
+    ],
+    "steps": [
+      "Pela las patatas y córtalas en láminas finas.",
+      "Fríelas con la cebolla en el aceite a fuego suave hasta que estén tiernas.",
+      "Bate los huevos, mézclalos con las patatas escurridas y cuaja la tortilla por los dos lados."
+    ]
+  },
+  {
+    "id": "gazpacho",
+    "title": "Gazpacho",
+    "minutes": 15,
+    "servings": 4,
+    "ingredients": [
+      { "name": "tomates maduros", "amount": 1, "unit": "kg" },
+      { "name": "pepino", "amount": 1, "unit": "" },
+      { "name": "pimiento verde", "amount": 1, "unit": "" },
+      { "name": "aceite de oliva", "amount": 5, "unit": "cucharadas" },
+      { "name": "vinagre", "amount": 2, "unit": "cucharadas" }
+    ],
+    "steps": [
+      "Trocea las verduras y échalas en el vaso de la batidora.",
+      "Añade el aceite, el vinagre y la sal, y tritura hasta que quede fino.",
+      "Déjalo en la nevera al menos dos horas antes de servirlo."
+    ]
+  },
+  {
+    "id": "macarrones-con-tomate",
+    "title": "Macarrones con tomate",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      { "name": "macarrones", "amount": 200, "unit": "g" },
+      { "name": "tomate triturado", "amount": 400, "unit": "g" },
+      { "name": "ajo", "amount": 2, "unit": "dientes" },
+      { "name": "aceite de oliva", "amount": 2, "unit": "cucharadas" }
+    ],
+    "steps": [
+      "Cuece los macarrones en agua con sal el tiempo que indique el paquete.",
+      "Sofríe los ajos laminados en el aceite y añade el tomate.",
+      "Mezcla la salsa con la pasta escurrida y sírvela caliente."
+    ]
+  }
+]
